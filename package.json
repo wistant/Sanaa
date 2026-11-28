@@ -1,13 +1,15 @@
 {
-  "name": "recurrly-monorepo",
+  "name": "onepay-monorepo",
   "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "turbo dev",
-    "dev:api": "pnpm --filter @recurrly/api dev",
-    "dev:mobile": "pnpm --filter @recurrly/mobile start",
+    "dev:api": "pnpm --filter @onepay/api dev",
+    "dev:mobile": "pnpm --filter onepay start",
     "build": "turbo build",
     "lint": "turbo lint",
+    "tokens": "pnpm --filter onepay tokens",
+    "rebrand": "pnpm --filter onepay rebrand",
     "clean": "turbo clean && rm -rf node_modules apps/*/node_modules"
   },
   "devDependencies": {
