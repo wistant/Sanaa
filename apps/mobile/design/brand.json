@@ -1,0 +1,7 @@
+{
+  "name": "NOM_DU_PROJET",
+  "slug": "nom-du-projet",
+  "scheme": "nomduprojet",
+  "tagline": "",
+  "bundleId": "com.example.nomduprojet"
+}
