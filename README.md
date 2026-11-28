@@ -21,11 +21,51 @@
   <img src="https://img.shields.io/badge/Turborepo-EF4444?logo=turborepo&logoColor=white&style=flat-square" alt="Turborepo" />
 </p>
 
+<p align="center">
+  <a href="#application-preview">Preview</a> &bull;
+  <a href="#overview">Overview</a> &bull;
+  <a href="#monorepo-architecture">Architecture</a> &bull;
+  <a href="#getting-started">Getting Started</a> &bull;
+  <a href="#available-commands">Commands</a> &bull;
+  <a href="#fork-notice--attribution">Fork Notice</a>
+</p>
+
+---
+
+## Application Preview
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="25%">
+        <img src="assets/login.png" alt="OnePay Sign In Screen" width="100%" />
+        <br />
+        <sub><b>Authentication</b></sub>
+      </td>
+      <td align="center" width="25%">
+        <img src="assets/inscription.png" alt="OnePay Registration Screen" width="100%" />
+        <br />
+        <sub><b>Onboarding & Sign Up</b></sub>
+      </td>
+      <td align="center" width="25%">
+        <img src="assets/home.png" alt="OnePay Subscriptions List Screen" width="100%" />
+        <br />
+        <sub><b>Active Subscriptions</b></sub>
+      </td>
+      <td align="center" width="25%">
+        <img src="assets/dashboard.png" alt="OnePay Spending Analytics Screen" width="100%" />
+        <br />
+        <sub><b>Analytics & Insights</b></sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
 ---
 
 > [!NOTE]
 > **Fork Notice & Attribution**  
-> This project is a fork and full restructuring of [`adrianhajdin/react-native-recurrly`](https://github.com/adrianhajdin/react-native-recurrly) by **Adrian Hajdin (JavaScript Mastery)**.  
+> This project is a fork and architectural restructuring of [`adrianhajdin/react-native-recurrly`](https://github.com/adrianhajdin/react-native-recurrly) by **Adrian Hajdin (JavaScript Mastery)**.  
 > It has been re-architected into an end-to-end monorepo comprising a dedicated Node.js/Express backend API alongside the mobile client, rebranded under the **OnePay** identity with custom design tokens, automated email reminder workflows, and hoisted pnpm workspace orchestration.
 
 ---
@@ -50,7 +90,7 @@ onepay/
 ├── apps/
 │   ├── mobile/         # Mobile client (Expo SDK 54 / React Native 0.81)
 │   └── api/            # Backend REST API (Node.js / Express / MongoDB)
-├── assets/             # Global repository brand assets (OnePay logo)
+├── assets/             # Brand assets and mobile application previews
 ├── packages/           # Shared libraries, configurations, and types
 ├── pnpm-workspace.yaml # Workspace definitions
 ├── turbo.json          # Pipeline definitions
