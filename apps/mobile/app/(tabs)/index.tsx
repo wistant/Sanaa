@@ -25,14 +25,25 @@ export default function App() {
     const { subscriptions, addSubscription } = useSubscriptionStore();
 
     // Get upcoming subscriptions (active subscriptions with renewal date within next 7 days)
-    const upcomingSubscriptions = useMemo(() => {
+    const upcomingSubscriptions = useMemo<UpcomingSubscription[]>(() => {
         const now = dayjs();
         const nextWeek = now.add(7, 'days');
-        return subscriptions.filter(sub =>
-            sub.status === 'active' &&
-            dayjs(sub.renewalDate).isAfter(now) &&
-            dayjs(sub.renewalDate).isBefore(nextWeek)
-        ).sort((a, b) => dayjs(a.renewalDate).diff(dayjs(b.renewalDate)));
+        return subscriptions
+            .filter(sub =>
+                sub.status === 'active' &&
+                sub.renewalDate &&
+                dayjs(sub.renewalDate).isAfter(now) &&
+                dayjs(sub.renewalDate).isBefore(nextWeek)
+            )
+            .sort((a, b) => dayjs(a.renewalDate).diff(dayjs(b.renewalDate)))
+            .map(sub => ({
+                id: sub.id,
+                icon: sub.icon,
+                name: sub.name,
+                price: sub.price,
+                currency: sub.currency,
+                daysLeft: Math.max(0, Math.ceil(dayjs(sub.renewalDate).diff(now, 'hour', true) / 24)),
+            }));
     }, [subscriptions]);
 
     const handleSubscriptionPress = (item: Subscription) => {
@@ -49,8 +60,8 @@ export default function App() {
         posthog.capture('subscription_created', {
             subscription_name: newSubscription.name,
             subscription_price: newSubscription.price,
-            subscription_frequency: newSubscription.frequency,
-            subscription_category: newSubscription.category,
+            subscription_frequency: newSubscription.frequency ?? null,
+            subscription_category: newSubscription.category ?? null,
         });
     };
 
