@@ -66,6 +66,7 @@ export default function RootLayout() {
   return (
     <PostHogProvider
       client={posthog}
+      debug={__DEV__}
       autocapture={{
         captureScreens: false,
         captureTouches: true,
