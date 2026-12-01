@@ -105,6 +105,7 @@ next-env.d.ts
 !LICENSE.md
 !SECURITY.md
 !LICENSE
+!DESIGN.md
 !PULL_REQUEST_TEMPLATE.md
 !AGENTS.md
 !CLAUDE.md
