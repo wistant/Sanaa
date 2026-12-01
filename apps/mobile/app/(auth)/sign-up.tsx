@@ -1,4 +1,4 @@
-import { View, Text, TextInput, Pressable, ScrollView, KeyboardAvoidingView, Platform } from 'react-native';
+import { View, Text, TextInput, Pressable, ScrollView, KeyboardAvoidingView, Platform, Image } from 'react-native';
 import { Link, useRouter, type Href } from 'expo-router';
 import { useSignUp, useAuth } from '@clerk/expo';
 import { useState } from 'react';
@@ -6,6 +6,7 @@ import { SafeAreaView as RNSafeAreaView } from 'react-native-safe-area-context';
 import { styled } from 'nativewind';
 import { usePostHog } from 'posthog-react-native';
 import { BRAND } from '@/constants/brand';
+import images from '@/constants/images';
 import { colors } from '@/constants/theme';
 
 const SafeAreaView = styled(RNSafeAreaView);
@@ -115,9 +116,11 @@ const SignUp = () => {
                             {/* Branding */}
                             <View className="auth-brand-block">
                                 <View className="auth-logo-wrap">
-                                    <View className="auth-logo-mark">
-                                        <Text className="auth-logo-mark-text">R</Text>
-                                    </View>
+                                    <Image
+                                        source={images.brandIcon}
+                                        className="size-14 rounded-2xl"
+                                        resizeMode="cover"
+                                    />
                                     <View>
                                         <Text className="auth-wordmark">{BRAND.name}</Text>
                                         <Text className="auth-wordmark-sub">SUBSCRIPTIONS</Text>
@@ -191,9 +194,11 @@ const SignUp = () => {
                         {/* Branding */}
                         <View className="auth-brand-block">
                             <View className="auth-logo-wrap">
-                                <View className="auth-logo-mark">
-                                    <Text className="auth-logo-mark-text">R</Text>
-                                </View>
+                                <Image
+                                    source={images.brandIcon}
+                                    className="size-14 rounded-2xl"
+                                    resizeMode="cover"
+                                />
                                 <View>
                                     <Text className="auth-wordmark">{BRAND.name}</Text>
                                     <Text className="auth-wordmark-sub">SUBSCRIPTIONS</Text>
