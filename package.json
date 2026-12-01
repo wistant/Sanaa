@@ -1,19 +1,27 @@
 {
-  "name": "onepay-monorepo",
+  "name": "sanaa-monorepo",
   "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "turbo dev",
-    "dev:api": "pnpm --filter @onepay/api dev",
-    "dev:mobile": "pnpm --filter onepay start",
+    "dev:api": "pnpm --filter @sanaa/api dev",
+    "dev:mobile": "pnpm --filter sanaa start",
     "build": "turbo build",
     "lint": "turbo lint",
-    "tokens": "pnpm --filter onepay tokens",
-    "rebrand": "pnpm --filter onepay rebrand",
+    "tokens": "pnpm --filter sanaa tokens",
+    "rebrand": "pnpm --filter sanaa rebrand",
     "clean": "turbo clean && rm -rf node_modules apps/*/node_modules"
   },
   "devDependencies": {
     "turbo": "^2.4.4"
   },
-  "packageManager": "pnpm@9.15.0"
+  "packageManager": "pnpm@9.15.0",
+  "pnpm": {
+    "overrides": {
+      "lightningcss": "1.30.1"
+    },
+    "patchedDependencies": {
+      "@clerk/expo@3.7.8": "patches/@clerk__expo.patch"
+    }
+  }
 }

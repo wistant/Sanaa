@@ -1,0 +1,32 @@
+diff --git a/dist/specs/NativeClerkModule.android.js b/dist/specs/NativeClerkModule.android.js
+index 455beee..1111111 100644
+--- a/dist/specs/NativeClerkModule.android.js
++++ b/dist/specs/NativeClerkModule.android.js
+@@ -1,8 +1,10 @@
+ let expo = require("expo");
+ 
+ //#region src/specs/NativeClerkModule.android.ts
+-var NativeClerkModule_android_default = (0, expo.requireNativeModule)("ClerkExpo");
++var NativeClerkModule_android_default = typeof expo.requireOptionalNativeModule === "function" 
++  ? expo.requireOptionalNativeModule("ClerkExpo") 
++  : null;
+ 
+ //#endregion
+ module.exports = NativeClerkModule_android_default;
+ //# sourceMappingURL=NativeClerkModule.android.js.map
+diff --git a/dist/specs/NativeClerkGoogleSignIn.android.js b/dist/specs/NativeClerkGoogleSignIn.android.js
+index 455beee..2222222 100644
+--- a/dist/specs/NativeClerkGoogleSignIn.android.js
++++ b/dist/specs/NativeClerkGoogleSignIn.android.js
+@@ -1,8 +1,10 @@
+ let expo = require("expo");
+ 
+ //#region src/specs/NativeClerkGoogleSignIn.android.ts
+-var NativeClerkGoogleSignIn_android_default = (0, expo.requireNativeModule)("ClerkGoogleSignIn");
++var NativeClerkGoogleSignIn_android_default = typeof expo.requireOptionalNativeModule === "function" 
++  ? expo.requireOptionalNativeModule("ClerkGoogleSignIn") 
++  : null;
+ 
+ //#endregion
+ module.exports = NativeClerkGoogleSignIn_android_default;
+ //# sourceMappingURL=NativeClerkGoogleSignIn.android.js.map

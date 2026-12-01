@@ -1,11 +1,12 @@
 {
-  "name": "@onepay/api",
+  "name": "@sanaa/api",
   "version": "0.0.0",
   "private": true,
   "type": "module",
   "scripts": {
     "start": "node app.js",
     "dev": "nodemon app.js",
+    "lint": "eslint .",
     "reminder:test": "bash scripts/test-reminder.sh"
   },
   "dependencies": {
