@@ -39,8 +39,6 @@
   <a href="#fork-notice--attribution">Fork Notice</a>
 </p>
 
----
-
 ## Application Preview
 
 <div align="center">
@@ -69,13 +67,6 @@
     </tr>
   </table>
 </div>
-
----
-
-> [!NOTE]
-> **Fork Notice & Attribution**  
-> This project is a fork and architectural restructuring of [`adrianhajdin/react-native-recurrly`](https://github.com/adrianhajdin/react-native-recurrly) by **Adrian Hajdin (JavaScript Mastery)**.  
-> It has been re-architected into an end-to-end monorepo comprising a dedicated Node.js/Express backend API alongside the mobile client, rebranded under the **Sanaa** identity with custom design tokens, automated email reminder workflows, and hoisted pnpm workspace orchestration.
 
 ---
 
@@ -209,6 +200,6 @@ pnpm dev:mobile
 ---
 
 ## Credits & License
-
-- Original upstream base: [`react-native-recurrly`](https://github.com/adrianhajdin/react-native-recurrly) by [Adrian Hajdin (JavaScript Mastery)](https://github.com/adrianhajdin).
-- Full monorepo adaptation, backend services, and Sanaa visual identity: **Sanaa**.
+ 
+> This project is a fork and architectural restructuring of [`adrianhajdin/react-native-recurrly`](https://github.com/adrianhajdin/react-native-recurrly) by **Adrian Hajdin (JavaScript Mastery)**.  
+> It has been re-architected into an end-to-end monorepo comprising a dedicated Node.js/Express backend API alongside the mobile client, rebranded under the **Sanaa** identity with custom design tokens, automated email reminder workflows, and hoisted pnpm workspace orchestration.
