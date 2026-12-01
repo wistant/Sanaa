@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/wistant-symbol.png" alt="OnePay Logo" width="90" height="90" />
+  <img src="assets/wistant-symbol.png" alt="Sanaa Logo" width="90" height="90" />
 </p>
 
-<h1 align="center">OnePay</h1>
+<h1 align="center">Sanaa</h1>
 
 <p align="center">
   <strong>All your subscriptions in one single place.</strong>
@@ -47,22 +47,22 @@
   <table>
     <tr>
       <td align="center" width="25%">
-        <img src="assets/login.png" alt="OnePay Sign In Screen" width="100%" />
+        <img src="assets/login.png" alt="Sanaa Sign In Screen" width="100%" />
         <br />
         <sub><b>Authentication</b></sub>
       </td>
       <td align="center" width="25%">
-        <img src="assets/inscription.png" alt="OnePay Registration Screen" width="100%" />
+        <img src="assets/inscription.png" alt="Sanaa Registration Screen" width="100%" />
         <br />
         <sub><b>Onboarding & Sign Up</b></sub>
       </td>
       <td align="center" width="25%">
-        <img src="assets/home.png" alt="OnePay Subscriptions List Screen" width="100%" />
+        <img src="assets/home.png" alt="Sanaa Subscriptions List Screen" width="100%" />
         <br />
         <sub><b>Active Subscriptions</b></sub>
       </td>
       <td align="center" width="25%">
-        <img src="assets/dashboard.png" alt="OnePay Spending Analytics Screen" width="100%" />
+        <img src="assets/dashboard.png" alt="Sanaa Spending Analytics Screen" width="100%" />
         <br />
         <sub><b>Analytics & Insights</b></sub>
       </td>
@@ -75,13 +75,13 @@
 > [!NOTE]
 > **Fork Notice & Attribution**  
 > This project is a fork and architectural restructuring of [`adrianhajdin/react-native-recurrly`](https://github.com/adrianhajdin/react-native-recurrly) by **Adrian Hajdin (JavaScript Mastery)**.  
-> It has been re-architected into an end-to-end monorepo comprising a dedicated Node.js/Express backend API alongside the mobile client, rebranded under the **OnePay** identity with custom design tokens, automated email reminder workflows, and hoisted pnpm workspace orchestration.
+> It has been re-architected into an end-to-end monorepo comprising a dedicated Node.js/Express backend API alongside the mobile client, rebranded under the **Sanaa** identity with custom design tokens, automated email reminder workflows, and hoisted pnpm workspace orchestration.
 
 ---
 
 ## Overview
 
-OnePay provides unified oversight over personal and business recurring payments to prevent unexpected renewals and track ongoing software costs.
+Sanaa provides unified oversight over personal and business recurring payments to prevent unexpected renewals and track ongoing software costs.
 
 - **Unified Registry**: Track subscriptions across categories, renewal intervals, payment methods, and price tiers.
 - **Renewal Timelines**: Proactive schedule tracking to identify upcoming charges before billing occurs.
@@ -95,7 +95,7 @@ OnePay provides unified oversight over personal and business recurring payments 
 The repository is structured as a pnpm workspace orchestrated via Turborepo:
 
 ```text
-onepay/
+sanaa/
 ├── apps/
 │   ├── mobile/         # Mobile client (Expo SDK 54 / React Native 0.81)
 │   └── api/            # Backend REST API (Node.js / Express / MongoDB)
@@ -211,4 +211,4 @@ pnpm dev:mobile
 ## Credits & License
 
 - Original upstream base: [`react-native-recurrly`](https://github.com/adrianhajdin/react-native-recurrly) by [Adrian Hajdin (JavaScript Mastery)](https://github.com/adrianhajdin).
-- Full monorepo adaptation, backend services, and OnePay visual identity: **OnePay**.
+- Full monorepo adaptation, backend services, and Sanaa visual identity: **Sanaa**.
