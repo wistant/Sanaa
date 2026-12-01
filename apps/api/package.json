@@ -6,6 +6,7 @@
   "scripts": {
     "start": "node app.js",
     "dev": "nodemon app.js",
+    "lint": "eslint .",
     "reminder:test": "bash scripts/test-reminder.sh"
   },
   "dependencies": {
