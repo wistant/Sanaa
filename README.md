@@ -1,8 +1,14 @@
 <p align="center">
-  <img src="assets/wistant-symbol.png" alt="Sanaa Logo" width="90" height="90" />
+  <img src="apps/mobile/assets/sanaa-kit/icon.png" alt="Sanaa Icon" width="88" height="88" />
 </p>
 
-<h1 align="center">Sanaa</h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="apps/mobile/assets/sanaa-kit/sanaa-logo-sombre.png" />
+    <source media="(prefers-color-scheme: light)" srcset="apps/mobile/assets/sanaa-kit/sanaa-logo.png" />
+    <img src="apps/mobile/assets/sanaa-kit/sanaa-logo.png" alt="Sanaa" width="220" />
+  </picture>
+</p>
 
 <p align="center">
   <strong>All your subscriptions in one single place.</strong>
@@ -90,7 +96,7 @@ sanaa/
 ├── apps/
 │   ├── mobile/         # Mobile client (Expo SDK 54 / React Native 0.81)
 │   └── api/            # Backend REST API (Node.js / Express / MongoDB)
-├── assets/             # Brand assets and mobile application previews
+├── assets/             # Mobile application previews and project specs
 ├── packages/           # Shared libraries, configurations, and types
 ├── pnpm-workspace.yaml # Workspace definitions
 ├── turbo.json          # Pipeline definitions
